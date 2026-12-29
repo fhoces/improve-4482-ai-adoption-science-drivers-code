@@ -1,0 +1,29 @@
+switch	place	why
+first_year_after	Figure 1, page 15	first paper in a year after 1980
+first_year_strict	Figure 1, page 15	"t > 1980" read as strictly after; open: 1980 included
+ai_first_year_min	page 15	first AI paper from 2012
+ai_first_year_max	page 15, Figure 1	first AI paper up to 2020
+data_end	Figure 1, page 15	end of the sample period
+snapshot_year	page 14 (OpenAlex of August 2022), page 19	citation counts are those of 2022
+min_prior_papers	page 14 and page 15	at least two papers before the first AI year
+min_prior_papers_control	page 22 (no count stated)	open: the exploratory profile needs two papers and incomplete authors are dropped (page 15)
+never_ai_until	page 22 (no end stated)	open: "never published an AI paper" read up to the end of the sample
+keyword_match	page 14 and Table A2	open: whole words, lower case; the paper says only "mentioned"
+cs_field	page 14	computer scientist = a paper in a journal whose main OpenAlex concept is computer science
+ai_concept	page 19	the concept that proximity is measured against
+drop_incomplete	page 15	the sample is formed after computing the variables and dropping incomplete authors
+match_replacement	page 22 (not stated)	open: each matched scientist is used once
+match_pick	page 22 (not stated)	open: random choice among eligible non-users, focal scientists in random order
+match_seed	none	seed of the random choice
+affiliation_rule	pages 16 to 17 (not stated)	open: the scientist's own most frequent institution (her own authorship rows) in the latest year before t that has one; ties to the lowest id
+inst_year_lag	page 17 ("in a given year") and page 26 (measured up to the year before)	institution variables in year t - 1
+ai_spec_top_share	page 17	top 10 percent of institutions by share of AI papers; open: ranked, share above 0
+cites_year_offset	pages 16 and 19	open: years since publication counted with the publication year
+hpc_unclear	pages 17 to 18 and Table A3	open: an unclear answer counts as no HPC (most unclear cities lacked it)
+embedding	page 19	file of abstract vectors, or free local Word2Vec (gensim); no paid model
+word2vec	page 19 (no settings stated)	open: gensim defaults
+abstract_vector	page 19 (not stated)	open: mean of the word vectors of the abstract
+standardize_exploratory	Tables 2 and A4	the same mean (0.18) in both: entered raw
+log_vars	page 20 and Table A4	counts and citation variables in logs; Table A4 prints them on a log scale where Table 2 prints raw means
+log_form	pages 15 and 20 (zeros not treated)	open: log(1 + x) because counts can be zero
+report_scale	Table 3 and footnote 6	coefficients (log odds); odds ratios are their exponentials

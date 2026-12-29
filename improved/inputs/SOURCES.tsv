@@ -1,0 +1,5 @@
+file	public address	date	sha256
+paper, arXiv version 2 (PDF; not in this repository)	https://arxiv.org/abs/2312.09843v2	2024-02-22	0e7ae01378c6c4542d0d389d819eac63de0037728a6c5395bf579bd13836c78b
+paper.txt, text of that PDF made by code/paper_text.py (read at run time for Tables A2 and A3 on real records; not in this repository)	https://arxiv.org/abs/2312.09843v2	2026-12-29	0a0d3b59c9c9b8426d3ba22cd48ea0544db9c3cb9767756100af761e469961e9
+journal supplement mmc1.pdf of the 2025 version (306,425 bytes, size read from the server first; read for the search only, not used by the code)	https://ars.els-cdn.com/content/image/1-s2.0-S0040162525003348-mmc1.pdf	2026-12-29	96e696e61d08e7d22875ee53d8a06a15d1b516eca378d52d4ee13771d664adcf
+OpenAlex records, Shanghai list by year, HPC answer texts, abstract vectors	not downloaded (the whole OpenAlex snapshot is not fetched; the HPC answers came from a paid service; the authors give data on request)	none	none

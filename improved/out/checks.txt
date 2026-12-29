@@ -1,0 +1,35 @@
+result	check	ours	target
+PASS	fixture: F matched to C, one pair, F is 1 and C is 0	2 rows	2 rows, F=1, C=0
+PASS	fixture: F co-authors up to t-1 (domain, CS, AI, newbie)	[2, 1, 1, 1]	[2, 1, 1, 1]
+PASS	fixture: F exploratory profile = distance of (1,0) and (0,1)	1.0	1.0
+PASS	fixture: F citation stock 5 + 3	8.0	8.0
+PASS	fixture: F international share	0.5	0.5
+PASS	fixture: F proximity (commonness of Radiology with AI in 2013)	1.0	1.0
+PASS	fixture: F institution I1, Shanghai 1, HPC 1	('I1', 1, 1)	('I1', 1, 1)
+PASS	fixture: C exploratory profile = distance of (1,0) and (1,1)	0.292893	0.292893
+PASS	fixture: C proximity 0, HPC 0	(0.0, 0)	(0.0, 0)
+PASS	fixture: exploratory profile enters the regression raw	[1.0, 0.2929]	[1.0, 0.2929]
+PASS	fixture: counts enter as log(1 + x)	[0.6931, 0.0]	[0.6931, 0.0]
+PASS	affiliation case: Z's own most frequent institution of the latest year before t (not co-authors', not earlier years)	I1	I1
+PASS	made-up records: chain runs	0	0
+PASS	made-up: no matched scientist used twice (switch: without replacement)	0	0
+PASS	made-up: each pair has one focal (1) and one matched (0)		
+PASS	made-up, recomputed from the records: pairs with first year	0	0
+PASS	made-up, recomputed from the records: pairs with first field	0	0
+PASS	made-up, recomputed from the records: pairs with control used AI	0	0
+PASS	made-up, recomputed from the records: pairs with control has CS	0	0
+PASS	made-up, recomputed from the records: pairs with no non-AI paper in t in the AI field	0	0
+PASS	made-up, recomputed from the records: pairs with no later paper	0	0
+PASS	made-up, recomputed from the records: pairs with focal t is not the first AI year	0	0
+PASS	made-up, recomputed from the records: pairs with fewer than 2 prior papers	0	0
+PASS	made-up: exploratory profile equals the mean pairwise cosine distance (largest gap)	2.22e-16	< 1e-9
+PASS	made-up, recomputed from the records: rows whose institution is not the scientist's own (latest prior year)	0	0
+PASS	made-up: proximity equals the commonness recomputed from counts of concept pairs (largest gap)	0.00e+00	< 1e-9
+PASS	made-up: exploratory coefficient is positive (the regularity built into the made-up records)	3.39	> 0
+PASS	made-up: observations = 2 x pairs	246	246
+PASS	generated pairs: coefficients within 4 standard errors of the planted ones (0.9, -0.5, 0.3)	[0.951, -0.503, 0.285]	[0.9, -0.5, 0.3]
+PASS	generated pairs: statsmodels conditional logit = our logit on differences (largest gap)	1.1e-16	< 1e-6
+PASS	generated pairs: odds ratios are exp(coefficient)		
+PASS	HPC answers labelled with the paper's expressions (yes, no, unclear)	[1, 0, 0]	[1, 0, 0]
+PASS	AI terms read from Table A2	5	> 0
+33 of 33 checks passed

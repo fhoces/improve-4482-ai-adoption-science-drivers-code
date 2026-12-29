@@ -1,0 +1,29 @@
+switch	value_used	place_in_paper	why
+first_year_after	1980	Figure 1, page 15	first paper in a year after 1980
+first_year_strict	true	Figure 1, page 15	t > 1980 read as strictly after; open: 1980 included
+ai_first_year_min	2012	page 15	first AI paper from 2012
+ai_first_year_max	2020	page 15, Figure 1	first AI paper up to 2020
+data_end	2020	Figure 1, page 15	end of the sample period
+snapshot_year	2022	page 14 (OpenAlex of August 2022), page 19	citation counts are those of 2022
+min_prior_papers	2	page 14 and page 15	at least two papers before the first AI year
+min_prior_papers_control	2	page 22 (no count stated)	open: the exploratory profile needs two papers and incomplete authors are dropped (page 15)
+never_ai_until	"""data_end"""	page 22 (no end stated)	"open: ""never published an AI paper"" read up to the end of the sample"
+keyword_match	"""word"""	page 14 and Table A2	"open: whole words, lower case; the paper says only ""mentioned"""
+cs_field	"""Computer science"""	page 14	computer scientist = a paper in a journal whose main OpenAlex concept is computer science
+ai_concept	"""Artificial intelligence"""	page 19	the concept that proximity is measured against
+drop_incomplete	"""before_matching"""	page 15	the sample is formed after computing the variables and dropping incomplete authors
+match_replacement	false	page 22 (not stated)	open: each matched scientist is used once
+match_pick	"""random"""	page 22 (not stated)	open: random choice among eligible non-users, focal scientists in random order
+match_seed	20240222	none	seed of the random choice
+affiliation_rule	"""latest_year_before_t"""	pages 16 to 17 (not stated)	open: the scientist's own most frequent institution (her own authorship rows) in the latest year before t that has one; ties to the lowest id
+inst_year_lag	1	"page 17 (""in a given year"") and page 26 (measured up to the year before)"	institution variables in year t - 1
+ai_spec_top_share	0.1	page 17	top 10 percent of institutions by share of AI papers; open: ranked, share above 0
+cites_year_offset	1	pages 16 and 19	open: years since publication counted with the publication year
+hpc_unclear	0	pages 17 to 18 and Table A3	open: an unclear answer counts as no HPC (most unclear cities lacked it)
+embedding	"""file"""	page 19	file of abstract vectors, or free local Word2Vec (gensim); no paid model
+word2vec	"{""vector_size"": 100, ""window"": 5, ""min_count"": 5, ""sg"": 0, ""epochs"": 5, ""seed"": 1, ""workers"": 1}"	page 19 (no settings stated)	open: gensim defaults
+abstract_vector	"""mean_of_word_vectors"""	page 19 (not stated)	open: mean of the word vectors of the abstract
+standardize_exploratory	false	Tables 2 and A4	the same mean (0.18) in both: entered raw
+log_vars	"[""inst_cit"", ""n_domain_col"", ""n_cs_col"", ""n_ai_col"", ""n_newbie_col"", ""cit_stock""]"	page 20 and Table A4	counts and citation variables in logs; Table A4 prints them on a log scale where Table 2 prints raw means
+log_form	"""log1p"""	pages 15 and 20 (zeros not treated)	open: log(1 + x) because counts can be zero
+report_scale	"""coefficient"""	Table 3 and footnote 6	coefficients (log odds); odds ratios are their exponentials

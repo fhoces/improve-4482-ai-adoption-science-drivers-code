@@ -1,0 +1,15 @@
+CAUGHT	P1 treatment year shifted: variables measured up to t, not t - 1	7 checks failed: fixture: F co-authors up to t-1 (domain, CS, AI, newbie); fixture: F exploratory profile = distance of (1,0) and (0,1); fixture: F international share
+CAUGHT	P1b treatment year shifted: t set one year after the first AI paper	4 checks failed: fixture: chain runs; fixture: F matched to C, one pair, F is 1 and C is 0; made-up, recomputed from the records: pairs with no later paper
+CAUGHT	P2 pairs matched with replacement while the switch says without	1 checks failed: made-up: no matched scientist used twice (switch: without replacement)
+CAUGHT	P3 exploratory profile standardised twice	1 checks failed: fixture: exploratory profile enters the regression raw
+CAUGHT	P4 odds ratio reported as the coefficient	2 checks failed: generated pairs: coefficients within 4 standard errors of the planted ones (0.9, -0.5, 0.3); generated pairs: statsmodels conditional logit = our logit on differences (largest gap)
+CAUGHT	P4b coefficient reported as the odds ratio	1 checks failed: generated pairs: odds ratios are exp(coefficient)
+CAUGHT	P5 wrong filter: a matched scientist may have an AI paper	1 checks failed: made-up, recomputed from the records: pairs with control used AI
+CAUGHT	P6 wrong match key: field of the first paper left out	1 checks failed: made-up, recomputed from the records: pairs with first field
+CAUGHT	P7 proximity: commonness from counts of papers, not of concept pairs	1 checks failed: made-up: proximity equals the commonness recomputed from counts of concept pairs (largest gap)
+CAUGHT	P8 affiliation: co-authors' institutions counted as the scientist's	2 checks failed: affiliation case: Z's own most frequent institution of the latest year before t (not co-authors', not earlier years); made-up, recomputed from the records: rows whose institution is not the scientist's own (latest prior year)
+CAUGHT	P9 affiliation: earliest year before t, not latest	1 checks failed: affiliation case: Z's own most frequent institution of the latest year before t (not co-authors', not earlier years)
+CAUGHT	P10 affiliation: least frequent institution	1 checks failed: affiliation case: Z's own most frequent institution of the latest year before t (not co-authors', not earlier years)
+CAUGHT	P11 matched scientist drawn from the next cohort	3 checks failed: fixture: chain runs; fixture: F matched to C, one pair, F is 1 and C is 0; made-up, recomputed from the records: pairs with first year
+CAUGHT	P12 citations counted up to the adoption year	1 checks failed: fixture: F citation stock 5 + 3
+14 of 14 planted errors caught

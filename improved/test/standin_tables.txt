@@ -1,0 +1,26 @@
+MADE-UP STAND-IN for the two tables that the code reads from the text of the paper.
+It holds no text of the paper. The tests and the made-up records use it; a run on real records needs the paper's text (see README).
+
+Table A2: stand-in list of terms that flag an AI paper
+Term
+Count [%]
+random forest
+40 [20.00]
+deep learning
+30 [15.00]
+pattern engine
+20 [10.00]
+learning lattice
+10 [5.00]
+synthetic cortex
+5 [2.50]
+
+Table A3: stand-in expressions that label an answer on high-performance computing
+Label Regular Expression
+Yes
+‘ˆyes, ’
+‘has a high( |-)performance computing’
+No
+‘ˆno, ’
+‘no information’
+Notes: made-up stand-in, in the layout of the printed table.
