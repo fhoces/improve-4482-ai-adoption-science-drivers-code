@@ -5,8 +5,8 @@
 | Study | Drivers and Barriers of AI Adoption and Use in Scientific Research |
 | Authors | Stefano Bianchini, Moritz Müller and Pierre Pelletier, 2024 (journal version 2025) |
 | Version used | arXiv 2312.09843, version 2 of 22 February 2024, https://arxiv.org/abs/2312.09843v2 |
-| Census score before | 3 of 7: the method is described in detail (scientists who start to use AI found in a public database of papers, paired with similar scientists who do not, compared in a regression whose variables are defined one by one); no code or data published |
-| Census score after | 4 of 7: code of ours, written from the paper, from records of the shape the paper describes to the matched pairs and the regression of Table 3; mark "our code, never run on the authors' data" |
+| Census score before | 2 of 6: the method is described in detail (scientists who start to use AI found in a public database of papers, paired with similar scientists who do not, compared in a regression whose variables are defined one by one); no code or data published |
+| Census score after | 3 of 6: code of ours, written from the paper, from records of the shape the paper describes to the matched pairs and the regression of Table 3; mark "our code, never run on the authors' data" |
 | Date | 29 December 2026 |
 | Done by | Claude Opus (build) and a second Claude Opus agent (check), under the census project's improvement protocol |
 | Cost | 6.66 dollars at API list prices: 3.32 for the searches, the code and its checks and 3.34 for the second check and this repository |
